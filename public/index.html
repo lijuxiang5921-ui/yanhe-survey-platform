@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>言和客服｜组织调研一页总表</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <header class="top">
+      <h1>言和客服｜组织调研（一页总表）</h1>
+      <nav>
+        <a href="/">本页填报</a>
+        <a href="/admin.html">管理后台</a>
+      </nav>
+    </header>
+
+    <div class="wrap">
+      <div class="hint-banner">
+        <strong>怎么填？</strong>
+        从上到下按顺序填完；带 <span class="optional-tag">（选填）</span> 的可以不填。
+        <strong>数字尽量写清楚</strong>（例如「每天处理约 80 条」），不要写「很多」「还行」。
+        可先点开下面蓝框<strong>对照范例</strong>，再回到白色表单填写<strong>你自己的真实情况</strong>。
+      </div>
+
+      <details class="sample-box" open>
+        <summary>填写范例（对照格式即可，以下为虚构演示，请勿照抄）</summary>
+        <p class="sample-intro">下面是一份「假想岗位」的正确填法示意。你只需要学「写得多具体」，内容一定要换成<strong>你自己的岗位</strong>。</p>
+        <div class="sample-example">
+          <p><strong>A. 基本情况</strong></p>
+          <div class="ex-line"><span class="ex-k">填报人：</span><span class="ex-v">李小华</span></div>
+          <div class="ex-line"><span class="ex-k">部门：</span><span class="ex-v">配单中心</span></div>
+          <div class="ex-line"><span class="ex-k">岗位：</span><span class="ex-v">配单专员</span></div>
+
+          <p><strong>B. 岗位在干什么（一句话）</strong></p>
+          <div class="ex-line"><span class="ex-v">把销售线索分配给合适的销售同事，并在表格里记下分配结果。</span></div>
+
+          <p><strong>C. 每天三件事（要写具体）</strong></p>
+          <div class="ex-line"><span class="ex-v">1）按规则把约 120 条新线索分给销售；2）在微信群里回复销售关于「谁先跟进」的问题；3）下班前导出当天分配表上交。</span></div>
+
+          <p><strong>D. 工作量（要带数字）</strong></p>
+          <div class="ex-line"><span class="ex-k">工作时长大约：</span><span class="ex-v">8 小时/天</span></div>
+          <div class="ex-line"><span class="ex-k">每天处理量：</span><span class="ex-v">分配约 120 条线索 + 回复约 40 条微信问询</span></div>
+
+          <p><strong>E. 最想改进的一点（要写痛点）</strong></p>
+          <div class="ex-line"><span class="ex-v">销售经常反映「同一天收到相似客户」，说明分配规则不清晰，希望我这边能和系统一起做「智能分单」。</span></div>
+        </div>
+      </details>
+
+      <div class="form-card">
+        <h2>组织调研一页总表</h2>
+        <p class="section-hint" style="margin-top: 0">每项尽量写真实、具体；提交后若要修改可由管理员在后台处理，或联系管理员删除后重填。</p>
+
+        <form id="form-master">
+          <h3 class="section-title">一、我是谁（基本信息）</h3>
+          <p class="section-hint">所有人都要填。</p>
+          <fieldset class="row">
+            <div>
+              <label>填报人姓名</label>
+              <input name="填报人姓名" type="text" required placeholder="例：张三" />
+            </div>
+            <div>
+              <label>所属部门</label>
+              <input name="所属部门" type="text" required placeholder="例：云客服中心" />
+            </div>
+            <div>
+              <label>岗位名称</label>
+              <input name="岗位名称" type="text" required placeholder="例：在线客服专员" />
+            </div>
+            <div>
+              <label>直属上级岗位/姓名</label>
+              <input name="直属上级" type="text" placeholder="例：客服主管 王芳" />
+            </div>
+            <div>
+              <label>下属人数（没有就填 0）</label>
+              <input name="下属人数" type="text" placeholder="例：0" />
+            </div>
+          </fieldset>
+
+          <h3 class="section-title">二、这个岗位是干什么的（职责与产出）</h3>
+          <p class="section-hint">对照范例，用<strong>一句话 + 三件具体事 + 数字</strong>。</p>
+          <fieldset class="row">
+            <div style="grid-column: 1 / -1">
+              <label>岗位核心目的（一句话）</label>
+              <input name="岗位核心目的" type="text" required placeholder="例：保证客户咨询在 15 秒内有人接起来并正确记录工单" />
+            </div>
+            <div>
+              <label>是否直接创造收入</label>
+              <select name="是否创造收入" required>
+                <option value="">请选择</option>
+                <option value="是">是（如销售、促成交的客服）</option>
+                <option value="否">否（支持、内务、质检等）</option>
+              </select>
+            </div>
+            <div>
+              <label>对客户体验影响大小</label>
+              <select name="是否影响客户" required>
+                <option value="">请选择</option>
+                <option value="高">高（直接对客户说话/处理订单）</option>
+                <option value="中">中</option>
+                <option value="低">低（几乎不接触客户）</option>
+              </select>
+            </div>
+            <div style="grid-column: 1 / -1">
+              <label>每天核心工作 1（写具体动作）</label>
+              <input name="每日核心工作1" type="text" required placeholder="例：用千牛接待约 150 人次咨询" />
+            </div>
+            <div style="grid-column: 1 / -1">
+              <label>每天核心工作 2</label>
+              <input name="每日核心工作2" type="text" placeholder="例：下班前填写当日接待量与异常工单表" />
+            </div>
+            <div style="grid-column: 1 / -1">
+              <label>每天核心工作 3</label>
+              <input name="每日核心工作3" type="text" placeholder="没有可填「无」" />
+            </div>
+            <div>
+              <label>每日总工作时长（小时）</label>
+              <input name="每日工作时长" type="text" placeholder="例：8" />
+            </div>
+            <div>
+              <label>每天处理量（必须带数字或次数）</label>
+              <input name="每日处理量" type="text" required placeholder="例：接待约 150 人次 + 登记 30 张工单" />
+            </div>
+            <div>
+              <label>核心 KPI（公司或部门给你定的指标）</label>
+              <input name="核心KPI" type="text" placeholder="例：满意度 ≥95%、首次响应 ≤15 秒" />
+            </div>
+            <div>
+              <label>KPI 完成率（%）</label>
+              <input name="KPI完成率" type="text" placeholder="例：92" />
+            </div>
+            <div>
+              <label>是否存在与你做「差不多事」的重复岗位</label>
+              <select name="是否重复岗位">
+                <option value="">不清楚选「否」</option>
+                <option value="是">是</option>
+                <option value="否">否</option>
+              </select>
+            </div>
+            <div>
+              <label>如果大量用系统/规则，这岗位可被替代的程度</label>
+              <select name="可替代程度" required>
+                <option value="">请选择</option>
+                <option value="高">高（重复操作多、规则清晰）</option>
+                <option value="中">中</option>
+                <option value="低">低（很依赖临场判断与沟通）</option>
+              </select>
+            </div>
+            <div style="grid-column: 1 / -1">
+              <label>工作中最耗时或最头疼的事 ①</label>
+              <input name="主要问题1" type="text" placeholder="例：高峰期同时弹 5 个窗口，系统卡顿" />
+            </div>
+            <div style="grid-column: 1 / -1">
+              <label>②</label>
+              <input name="主要问题2" type="text" />
+            </div>
+            <div style="grid-column: 1 / -1">
+              <label>③</label>
+              <input name="主要问题3" type="text" />
+            </div>
+            <div>
+              <label>以上问题严重吗？（1 最轻，5 最重）</label>
+              <select name="问题评分" required>
+                <option value="">请选择</option>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+              </select>
+            </div>
+            <div>
+              <label>你觉得这个岗位今后更适合怎么处理</label>
+              <select name="建议处理" required>
+                <option value="">请选择</option>
+                <option value="保留">保留</option>
+                <option value="优化">优化（加工具/减流程）</option>
+                <option value="合并">与其他岗位合并</option>
+                <option value="取消">取消或改用系统（需说明理由）</option>
+              </select>
+            </div>
+          </fieldset>
+
+          <h3 class="section-title">三、最常干的三件「具体活」（工作拆解）</h3>
+          <p class="section-hint">每件事填一小格；若不足三件，第三件可填「无」。</p>
+
+          <div class="subgrid">
+            <h4>重点工作 ①</h4>
+            <fieldset class="row">
+              <div style="grid-column: 1 / -1">
+                <label>工作名称</label>
+                <input name="重点1_工作名称" type="text" placeholder="例：接待售后咨询" />
+              </div>
+              <div>
+                <label>多久做一次</label>
+                <select name="重点1_频率">
+                  <option value="">选填</option>
+                  <option value="每天">每天</option>
+                  <option value="每周">每周</option>
+                  <option value="每月">每月</option>
+                </select>
+              </div>
+              <div>
+                <label>做一次大约几分钟</label>
+                <input name="重点1_单次分钟" type="text" placeholder="例：5" />
+              </div>
+              <div>
+                <label>是不是每天重复干的活</label>
+                <select name="重点1_是否重复">
+                  <option value="">选填</option>
+                  <option value="是">是</option>
+                  <option value="否">否</option>
+                </select>
+              </div>
+              <div>
+                <label>能不能用电脑规则帮上忙（可系统化）</label>
+                <select name="重点1_可系统化">
+                  <option value="">选填</option>
+                  <option value="高">高</option>
+                  <option value="中">中</option>
+                  <option value="低">低</option>
+                </select>
+              </div>
+            </fieldset>
+          </div>
+
+          <div class="subgrid">
+            <h4>重点工作 ②</h4>
+            <fieldset class="row">
+              <div style="grid-column: 1 / -1">
+                <label>工作名称</label>
+                <input name="重点2_工作名称" type="text" />
+              </div>
+              <div>
+                <label>多久做一次</label>
+                <select name="重点2_频率">
+                  <option value="">选填</option>
+                  <option value="每天">每天</option>
+                  <option value="每周">每周</option>
+                  <option value="每月">每月</option>
+                </select>
+              </div>
+              <div>
+                <label>做一次大约几分钟</label>
+                <input name="重点2_单次分钟" type="text" />
+              </div>
+              <div>
+                <label>是否重复</label>
+                <select name="重点2_是否重复">
+                  <option value="">选填</option>
+                  <option value="是">是</option>
+                  <option value="否">否</option>
+                </select>
+              </div>
+              <div>
+                <label>可系统化</label>
+                <select name="重点2_可系统化">
+                  <option value="">选填</option>
+                  <option value="高">高</option>
+                  <option value="中">中</option>
+                  <option value="低">低</option>
+                </select>
+              </div>
+            </fieldset>
+          </div>
+
+          <div class="subgrid">
+            <h4>重点工作 ③ <span class="optional-tag">（选填）</span></h4>
+            <fieldset class="row">
+              <div style="grid-column: 1 / -1">
+                <label>工作名称</label>
+                <input name="重点3_工作名称" type="text" placeholder="没有可空着" />
+              </div>
+              <div>
+                <label>多久做一次</label>
+                <select name="重点3_频率">
+                  <option value="">选填</option>
+                  <option value="每天">每天</option>
+                  <option value="每周">每周</option>
+                  <option value="每月">每月</option>
+                </select>
+              </div>
+              <div>
+                <label>做一次大约几分钟</label>
+                <input name="重点3_单次分钟" type="text" />
+              </div>
+              <div>
+                <label>是否重复</label>
+                <select name="重点3_是否重复">
+                  <option value="">选填</option>
+                  <option value="是">是</option>
+                  <option value="否">否</option>
+                </select>
+              </div>
+              <div>
+                <label>可系统化</label>
+                <select name="重点3_可系统化">
+                  <option value="">选填</option>
+                  <option value="高">高</option>
+                  <option value="中">中</option>
+                  <option value="低">低</option>
+                </select>
+              </div>
+            </fieldset>
+          </div>
+
+          <h3 class="section-title">四、一个「最卡」的流程（流程痛点）</h3>
+          <p class="section-hint">想一个你经常碰到的流程：比如请假、分单、换班、客诉升级……写<strong>最堵的一步</strong>即可。</p>
+          <fieldset class="row">
+            <div>
+              <label>流程名字</label>
+              <input name="痛点_流程名称" type="text" placeholder="例：客户投诉升级处理" />
+            </div>
+            <div>
+              <label>卡在哪一步 / 谁慢</label>
+              <input name="痛点_步骤说明" type="text" placeholder="例：要找主管签字，主管常开会，平均多等 2 小时" />
+            </div>
+            <div>
+              <label>这一步通常涉及哪些岗位</label>
+              <input name="痛点_涉及岗位" type="text" placeholder="例：客服 → 组长 → 项目经理" />
+            </div>
+            <div>
+              <label>有没有「干等」或「审批太多」</label>
+              <select name="痛点_等待审批">
+                <option value="">选填</option>
+                <option value="无">几乎没有</option>
+                <option value="有等待">有等待</option>
+                <option value="审批过多">审批过多</option>
+              </select>
+            </div>
+            <div>
+              <label>严重程度（1～5，5 最糟）</label>
+              <select name="痛点_严重程度">
+                <option value="">选填</option>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+              </select>
+            </div>
+            <div style="grid-column: 1 / -1">
+              <label>你觉得怎么改会好一点</label>
+              <textarea name="痛点_优化建议" placeholder="例：改成企业微信里二级审批，超过 30 分钟自动提醒"></textarea>
+            </div>
+          </fieldset>
+
+          <h3 class="section-title">五、希望电脑/系统帮你干什么（系统机会）</h3>
+          <p class="section-hint">想想：如果明天给你配个「小助手」，你最想它先帮你做哪一件？</p>
+          <fieldset class="row">
+            <div style="grid-column: 1 / -1">
+              <label>最想自动化的工作（写一件就够）</label>
+              <input name="系统_最想自动化" type="text" placeholder="例：自动把相同问题的话术贴在输入框里" />
+            </div>
+            <div>
+              <label>现在是怎么做的</label>
+              <select name="系统_当前方式">
+                <option value="">选填</option>
+                <option value="纯人工">纯人工</option>
+                <option value="Excel">Excel</option>
+                <option value="微信群">微信群</option>
+                <option value="简道云">简道云</option>
+                <option value="其他系统">其他系统</option>
+              </select>
+            </div>
+            <div>
+              <label>这件事对公司有多急</label>
+              <select name="系统_自动化优先级">
+                <option value="">选填</option>
+                <option value="高">高</option>
+                <option value="中">中</option>
+                <option value="低">低</option>
+              </select>
+            </div>
+            <div style="grid-column: 1 / -1">
+              <label>更适合放在哪个系统里（猜一个即可）</label>
+              <select name="系统_建议模块">
+                <option value="">选填</option>
+                <option value="分单系统">分单系统</option>
+                <option value="排班系统">排班系统</option>
+                <option value="客户/CRM">客户/CRM</option>
+                <option value="质检系统">质检系统</option>
+                <option value="数据中台">数据中台</option>
+                <option value="SOP流程引擎">SOP流程引擎</option>
+                <option value="其他">其他</option>
+              </select>
+            </div>
+          </fieldset>
+
+          <h3 class="section-title">六、部门整体情况 <span class="optional-tag">（选填，部门负责人填）</span></h3>
+          <p class="section-hint">普通员工可全部留空；如果你是部门负责人，请尽量填。</p>
+          <fieldset class="row">
+            <div>
+              <label>部门总人数</label>
+              <input name="部门_总人数" type="text" placeholder="例：45" />
+            </div>
+            <div>
+              <label>直接产出人数（一线客服/销售等）</label>
+              <input name="部门_直接产出人数" type="text" placeholder="例：38" />
+            </div>
+            <div>
+              <label>支持岗位人数（数据/质检/培训等）</label>
+              <input name="部门_支持岗位人数" type="text" placeholder="例：7" />
+            </div>
+            <div>
+              <label>你觉得本部门是否「人多了/事重复」1～5（5 最臃肿）</label>
+              <select name="部门_冗余自评">
+                <option value="">选填</option>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+              </select>
+            </div>
+          </fieldset>
+
+          <button class="btn" type="submit">提交整页总表</button>
+          <div id="msg-master" class="msg" style="display: none"></div>
+        </form>
+      </div>
+    </div>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

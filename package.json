@@ -1,0 +1,19 @@
+{
+  "name": "yanhe-survey-platform",
+  "version": "1.0.0",
+  "description": "言和客服｜岗位与流程调研系统 — 前台填报 + 后台汇总 + Excel 导出",
+  "main": "server.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "express-session": "^1.18.1",
+    "xlsx": "^0.18.5"
+  }
+}

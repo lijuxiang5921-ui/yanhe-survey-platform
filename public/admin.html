@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>后台管理 — 言和组织调研</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <header class="top">
+      <h1>言和组织调研 · 管理后台</h1>
+      <nav>
+        <a href="/">员工填报</a>
+      </nav>
+    </header>
+
+    <div class="wrap">
+      <section id="login-box" class="admin-login">
+        <h2>管理员登录</h2>
+        <p class="hint">默认账号密码见 README，部署后请务必修改环境变量。</p>
+        <form id="login-form">
+          <fieldset>
+            <label>用户名</label>
+            <input name="username" type="text" value="admin" required />
+            <label style="margin-top: 12px">密码</label>
+            <input name="password" type="password" required />
+          </fieldset>
+          <button class="btn" type="submit" style="margin-top: 16px; width: 100%">登录</button>
+          <div id="login-msg" class="msg err" style="display: none; margin-top: 12px"></div>
+        </form>
+      </section>
+
+      <section id="dash" style="display: none">
+        <div class="toolbar">
+          <button class="btn secondary" type="button" id="btn-logout">退出</button>
+          <button class="btn" type="button" id="btn-export">导出 Excel</button>
+          <span style="flex: 1"></span>
+          <label style="margin: 0; font-size: 14px; color: var(--muted)"
+            >类型
+            <select id="f-type" style="width: auto; display: inline-block; margin-left: 6px">
+              <option value="">全部</option>
+              <option value="master">一页总表</option>
+              <option value="position">岗位调研</option>
+              <option value="work">工作拆解</option>
+              <option value="flow">流程问题</option>
+              <option value="system">系统替代</option>
+              <option value="department">部门对比</option>
+            </select>
+          </label>
+          <label style="margin: 0 0 0 12px; font-size: 14px; color: var(--muted)"
+            >起
+            <input type="date" id="f-from" style="width: auto; display: inline-block" />
+          </label>
+          <label style="margin: 0 0 0 8px; font-size: 14px; color: var(--muted)"
+            >止
+            <input type="date" id="f-to" style="width: auto; display: inline-block" />
+          </label>
+          <label style="margin: 0 0 0 12px; font-size: 14px; color: var(--muted)"
+            >关键字
+            <input type="text" id="f-q" placeholder="搜 payload" style="width: 160px; display: inline-block" />
+          </label>
+          <button class="btn secondary" type="button" id="btn-filter">筛选</button>
+        </div>
+
+        <p id="stats" class="hint" style="margin-top: 0"></p>
+
+        <div class="table-wrap">
+          <table class="data">
+            <thead>
+              <tr>
+                <th>时间</th>
+                <th>类型</th>
+                <th>摘要</th>
+                <th>操作</th>
+              </tr>
+            </thead>
+            <tbody id="tbody"></tbody>
+          </table>
+        </div>
+        <div class="pagination">
+          <button class="btn secondary" type="button" id="btn-prev">上一页</button>
+          <span id="page-info"></span>
+          <button class="btn secondary" type="button" id="btn-next">下一页</button>
+        </div>
+
+        <div id="detail" style="margin-top: 24px; display: none">
+          <h3>记录详情</h3>
+          <pre
+            id="detail-pre"
+            style="background: #fff; padding: 16px; border-radius: 8px; border: 1px solid var(--line); overflow: auto; max-height: 400px; font-size: 12px"
+          ></pre>
+        </div>
+      </section>
+    </div>
+
+    <script src="/admin.js"></script>
+  </body>
+</html>

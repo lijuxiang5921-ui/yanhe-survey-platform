@@ -1,0 +1,16 @@
+# Render Blueprint：连接 GitHub 后可用「Apply」自动识别
+# https://render.com/docs/blueprint-spec
+services:
+  - type: web
+    name: yanhe-survey-platform
+    runtime: node
+    plan: free
+    region: oregon
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_VERSION
+        value: "20"
+      # 部署后在控制台手动添加（必填）：
+      # ADMIN_PASSWORD  — 后台登录密码（不要用默认值）
+      # SESSION_SECRET  — 任意 32 位以上随机字符串
