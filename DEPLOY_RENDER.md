@@ -29,6 +29,15 @@ git push -u origin main
 
 把 `你的用户名` 和仓库路径换成您在上一步创建的。
 
+### 若终端提示输入 Password
+
+GitHub 已不支持用「账户登录密码」推送。`Password` 处请粘贴 **Personal Access Token (classic)**，创建时：
+
+- **Note** 必填（任意备注，如 `Mac push`）
+- 勾选 **`repo`** 权限（私有仓库必须）
+
+创建入口：<https://github.com/settings/tokens>
+
 ---
 
 ## 第二步：连 Render
